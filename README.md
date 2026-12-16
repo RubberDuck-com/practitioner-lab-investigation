@@ -6,6 +6,8 @@ It is 08:15 UTC. The overnight reconciliation team has received a journal with â
 
 Allow 75â€“120 minutes. Work offline on this fictional Python 3.9+ project. Use Rubber Duck on the checkout to trace at least one decision. If working from the distributed Git bundle, clone it before starting so your changes can be compared to the issued season commit.
 
+On Windows, run `py` or `python` wherever this README says `python3`. Typing `python3` there opens the Microsoft Store prompt instead.
+
 ## How to take this assessment
 
 The assessments are always open, free to enter and self-paced. There is no cap on participants. Choose any one, two or all three tracks on the Rubber Duck program website. You can start with this repository and work on your own schedule. The time estimate is a guide to the work involved. Each submission is assessed against its own edition and starting revision.
