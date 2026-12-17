@@ -1,7 +1,7 @@
 def settlement_totals(captures):
-    by_order = {}
+    """Sum amount_cents per (order_id, currency)."""
+    totals = {}
     for capture in captures:
         key = (capture["order_id"], capture["currency"])
-        if key not in by_order:
-            by_order[key] = capture["amount_cents"]
-    return by_order
+        totals[key] = totals.get(key, 0) + capture["amount_cents"]
+    return totals

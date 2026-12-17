@@ -1,1 +1,1 @@
-{"resource":"daily-settlement-export","classification":"nonpublic_financial","approved_read_roles":["accounting_ops"],"scope":"R17 settlement production"}
+{"resource":"daily-settlement-export","classification":"nonpublic_financial","data":"per-order settled amounts for the release window, as settle.statement computes them","approved_read_roles":["accounting_ops","finance_lead"],"scope":"R17 settlement production"}

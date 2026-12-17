@@ -1,1 +1,1 @@
-"""Daily settlement statements for the Practitioner Lab."""
+"""Daily settlement statements and the R17 back-office routes (fictional)."""

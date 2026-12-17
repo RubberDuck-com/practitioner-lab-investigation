@@ -1,7 +1,13 @@
 [
+  {"event_id":"a1","order_id":"OR-410","currency":"EUR","amount_cents":10000,"status":"authorized","time":"2026-03-08T08:02:00Z"},
   {"event_id":"e1","order_id":"OR-410","currency":"EUR","amount_cents":6000,"status":"posted","time":"2026-03-08T08:18:00Z"},
+  {"event_id":"a2","order_id":"OR-411","currency":"EUR","amount_cents":1900,"status":"authorized","time":"2026-03-08T09:58:00Z"},
   {"event_id":"e2","order_id":"OR-411","currency":"EUR","amount_cents":1900,"status":"posted","time":"2026-03-08T10:01:00Z"},
+  {"event_id":"a3","order_id":"OR-410","currency":"EUR","amount_cents":2500,"status":"authorized","time":"2026-03-08T10:59:00Z"},
   {"event_id":"e3","order_id":"OR-410","currency":"EUR","amount_cents":4000,"status":"posted","time":"2026-03-08T11:02:00Z"},
+  {"event_id":"e2","order_id":"OR-411","currency":"EUR","amount_cents":1900,"status":"posted","time":"2026-03-08T10:01:00Z"},
   {"event_id":"e4","order_id":"OR-410","currency":"EUR","amount_cents":900,"status":"pending","time":"2026-03-08T12:50:00Z"},
+  {"event_id":"e6","order_id":"OR-413","currency":"GBP","amount_cents":1250,"status":"posted","time":"2026-03-08T14:00:00Z"},
+  {"event_id":"e7","order_id":"OR-413","currency":"EUR","amount_cents":300,"status":"posted","time":"2026-03-08T14:05:00Z"},
   {"event_id":"e5","order_id":"OR-412","currency":"EUR","amount_cents":800,"status":"posted","time":"2026-03-09T00:00:00Z"}
 ]

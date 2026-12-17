@@ -1,1 +1,1 @@
-{"resource":"daily-settlement-export","read_roles":["accounting_ops","general_staff"]}
+{"resource":"daily-settlement-export","deployment":"production","permission":"settlement.read","read_roles":["accounting_ops","finance_lead"]}

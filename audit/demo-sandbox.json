@@ -1,1 +1,1 @@
-{"resource":"daily-settlement-export","read_roles":["accounting_ops","demo_facilitators"]}
+{"resource":"daily-settlement-export","deployment":"demo","permission":"settlement.read","read_roles":["accounting_ops","demo_facilitators","finance_lead"]}
