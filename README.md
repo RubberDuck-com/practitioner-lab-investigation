@@ -20,7 +20,8 @@ You cannot pass this challenge without Rubber Duck. The program website automati
 
 **Set up**
 
-- Connect the Rubber Duck MCP server to your coding agent with [Quickstart with MCP](https://docs.rubberduck.com/getting-started/quickstart) (Claude Code, Cursor, Codex, Antigravity or VS Code), or use [Rubber Duck Chat](https://rubberduck.com/chat) on the web with this repository.
+- Connect the Rubber Duck MCP server to your coding agent with [Quickstart with MCP](https://docs.rubberduck.com/getting-started/quickstart) (Claude Code, Cursor, Codex, Antigravity or VS Code).
+- Calls made in Rubber Duck Chat don't count toward the evidence yet; use the Rubber Duck MCP in your coding agent.
 - Use the same Rubber Duck account you will submit with. Calls made with another account don't count.
 - Load this repository at the starting commit, tag `s01-v2` (`ee9f28372a125ee549667d06cb7c4ca0d9a97ba6`). With the MCP, ask your agent to load it, or call `load_code(repo="RubberDuck-com/practitioner-lab-investigation", commit="ee9f28372a125ee549667d06cb7c4ca0d9a97ba6")`.
 
